@@ -1,0 +1,6 @@
+{
+  "name": "Chess Repertoire Master",
+  "description": "Unlimited personal chess opening repertoire builder, variation tree explorer, spaced repetition trainer, and local AI practice studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
